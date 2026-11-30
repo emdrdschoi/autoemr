@@ -1,0 +1,25 @@
+{
+  "version": "0.1.30",
+  "tag": "android-v0.1.30-preview",
+  "repository": "emdrdschoi/autoemr",
+  "server_only": true,
+  "android": true,
+  "prerelease": true,
+  "assets": [
+    {
+      "name": "EMRVoice-0.1.30-preview.apk",
+      "bytes": 102803,
+      "sha256": "215fb02ba927c9fc77e6a68bee6c5c7296350c9a1e9fb2a88ca5fc49a35a71b2"
+    },
+    {
+      "name": "INSTALL.md",
+      "bytes": 29839,
+      "sha256": "d6b618e59023bd9bf90f5f6ba5a0a36f1a58060c93dfb877ccb28e4986098e32"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 171,
+      "sha256": "22061a182e3c07f659ad4ab802513281973e279bb7fc7c51bed84889c958bcc2"
+    }
+  ]
+}
