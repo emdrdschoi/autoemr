@@ -1,0 +1,23 @@
+{
+  "version": "3.154",
+  "tag": "v3.154",
+  "repository": "emdrdschoi/autoemr",
+  "server_only": false,
+  "assets": [
+    {
+      "name": "EMRauto_v3.154_compact.zip",
+      "bytes": 2002272,
+      "sha256": "d1f16c8ca1d21816d0b8138eff7597b286430796ee30175749f7ffa76bf4016a"
+    },
+    {
+      "name": "Historytaker_v3.154_server.zip",
+      "bytes": 26526,
+      "sha256": "f7edc2a15612861c902eb882e675758481f3c71ad9d2032c97eae18d68e5080a"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 190,
+      "sha256": "c65b6b23a863aa2ca49c2c7db6114b3f03b1e7d769fa5d25965b8e7be0a5e648"
+    }
+  ]
+}
